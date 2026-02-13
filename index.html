@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hill Climbing Car Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Game Container -->
+    <div class="game-container">
+        <!-- Game Info Panel -->
+        <div class="info-panel">
+            <div class="stat">
+                <span class="label">Distance:</span>
+                <span id="distance" class="value">0m</span>
+            </div>
+            <div class="stat">
+                <span class="label">Fuel:</span>
+                <span id="fuel" class="value">100%</span>
+            </div>
+            <div class="stat">
+                <span class="label">Speed:</span>
+                <span id="speed" class="value">0</span>
+            </div>
+        </div>
+
+        <!-- Canvas for Game Rendering -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- Game Over Screen (hidden by default) -->
+        <div id="game-over" class="game-over hidden">
+            <h1>Game Over!</h1>
+            <p id="game-over-reason">You flipped over!</p>
+            <p>Distance Traveled: <span id="final-distance">0</span>m</p>
+            <button id="restart-btn">Restart Game</button>
+        </div>
+
+        <!-- Instructions -->
+        <div class="instructions">
+            <p><strong>Controls:</strong> → Accelerate | ← Brake | Collect fuel to keep going!</p>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
